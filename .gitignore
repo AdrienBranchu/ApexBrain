@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# ApexBrain Specific
+cache/
+*.log
+
+# Mac
+.DS_Store
